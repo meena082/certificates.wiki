@@ -1,5 +1,6 @@
 * ### Internship Certificate
   [Internship Letter_Meena.pdf](https://github.com/meena082/certificates/files/11396362/Internship.Letter_Meena.pdf)
+  ![Internship Letter_Meena_page-0001](https://github.com/meena082/certificates/assets/64583546/e584de2d-113b-410d-8ac2-efd841f4e25b)
 * ### Letter of Recommendation
   [LOR_Meena.pdf](https://github.com/meena082/certificates/files/11396365/LOR_Meena.pdf)
 * ### [NEW] Ultimate AWS Certified Cloud Practitioner - 2023
