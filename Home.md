@@ -3,6 +3,7 @@
   ![Internship Letter_Meena_page-0001](https://github.com/meena082/certificates/assets/64583546/e584de2d-113b-410d-8ac2-efd841f4e25b)
 * ### Letter of Recommendation
   [LOR_Meena.pdf](https://github.com/meena082/certificates/files/11396365/LOR_Meena.pdf)
+  ![LOR_Meena_page-0001](https://github.com/meena082/certificates/assets/64583546/f3a2be64-ed55-48ff-8703-d113b6e1a25f)
 * ### [NEW] Ultimate AWS Certified Cloud Practitioner - 2023
   https://udemy-certificate.s3.amazonaws.com/pdf/UC-f349e378-ee33-4b4a-bb47-53e87566d965.pdf
 * ### Data Structure in C++ 
