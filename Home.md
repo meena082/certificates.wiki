@@ -10,6 +10,7 @@
   https://www.udemy.com/certificate/UC-d62716be-6910-4e58-9175-2e7b4a929712/
 * ### AWS
   ![AWS](https://user-images.githubusercontent.com/64583546/231136807-4beba0ff-1b10-407e-8f02-f3c7f883b2c3.jpeg)
+  https://coursera.org/share/a9d30b52275bb62a6e30bbeaa1a30fff
 
 
 
